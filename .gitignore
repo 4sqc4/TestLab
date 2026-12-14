@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Локальная база данных и рабочие файлы
+*.db
+*.db-journal
+*.sqlite
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Временные файлы
+qa/
+.chrome-screenshot-profile/
